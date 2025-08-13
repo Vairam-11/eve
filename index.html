@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="Stylesheet"href="index.css">
+</head>
+<body>
+   <center><div id="card">Hover Me!</div>
+   <div id="clock">00:00:00</div>
+    <div id="message"></div></center>
+    <audio id="tickSound" src="slow-cinematic-clock-ticking-357979.mp3" preload="auto"></audio>
+    
+  
+</body>
+<script src="index.js"></script>
+<script>
+  const tick = document.getElementById("tickSound");
+
+  setInterval(() => {
+    tick.currentTime = 0;
+    tick.play();
+  }, 1000); // plays every second
+</script>
+</html>
